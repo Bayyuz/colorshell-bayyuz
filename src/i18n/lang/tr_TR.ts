@@ -25,6 +25,8 @@ export default {
 
     close:"Kapat",
     kill:"Süreci Sonlandır",
+    
+    password: "Parola",
 
     media: {
         play: "Oynat",
@@ -99,7 +101,9 @@ export default {
             },
             network: {
                 title: "Ağ",
-                interface: "Ara yüzü"
+                interface: "Ara yüzü",
+                enter_password_for: "Şu ağın parolasını girin",
+                connection_error: "Ağ bağlantı hatası"
             }
         }
     },
